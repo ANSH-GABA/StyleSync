@@ -1,0 +1,72 @@
+# -------------------------
+# NODE / REACT - DEPENDENCIES
+# -------------------------
+node_modules/
+/client/node_modules
+/server/node_modules
+/.pnp
+.pnp.js
+
+# Build folders
+/build
+/client/build
+dist/
+
+# -------------------------
+# PYTHON - DEPENDENCIES & CACHE
+# -------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# -------------------------
+# ML / AI MODEL FILES (VERY LARGE - DO NOT TRACK)
+# -------------------------
+*.pth
+*.h5
+*.pt
+*.ckpt
+*.model
+models/
+pytorch-20260322T175821Z-3-002/
+
+# -------------------------
+# ENVIRONMENT FILES
+# -------------------------
+.env
+.env.local
+.env.*.local
+/server/.env
+.env.example
+
+# -------------------------
+# LOG FILES
+# -------------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+debug.log
+
+# -------------------------
+# OS/IDE FILES
+# -------------------------
+.DS_Store
+Thumbs.db
+.vscode/extensions/
+.idea/
+*.swp
+*.swo
+
+# -------------------------
+# PROJECT SPECIFIC
+# -------------------------
+/coverage
+.pytest_cache/
+*.zip
+test_enhanced_analysis.js
