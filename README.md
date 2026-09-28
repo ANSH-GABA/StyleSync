@@ -13,7 +13,7 @@
 
 **Experience fashion before you buy.** StyleSync bridges cutting-edge Computer Vision, real-time pose tracking, and full-stack e-commerce into an intuitive virtual try-on fitting studio.
 
-[Explore Features](#-core-features) • [Recruiter Quick Glance](#-recruiter-quick-glance-30-second-summary) • [System Architecture](#-system-architecture) • [Quick Start](#-getting-started) • [API Documentation](#-api-endpoints-reference)
+[Explore Features](#-core-features) • [ Quick Glance](#quick-glance-30-second-summary) • [System Architecture](#-system-architecture) • [Quick Start](#-getting-started) • [API Documentation](#-api-endpoints-reference)
 
 </div>
 
